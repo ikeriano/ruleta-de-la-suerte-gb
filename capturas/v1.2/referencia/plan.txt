@@ -1,0 +1,28 @@
+PLAN · La Ruleta de la Suerte con el plató del vídeo de Roblox (rlt-WV9qeSE, 21:18)
+Fuente: vídeo descargado en 854x480 (es la calidad más alta que YouTube ofrece ahora mismo) -> video.mp4
+Capturas clave: keyframes/01..16_*.jpg · Hoja marcada: plan_marcado.jpg
+
+Elementos del plató (números en plan_marcado.jpg):
+1 Ruleta horizontal: 24 gajos, cifras en vertical, centro verde, clavijas
+2 Consola octogonal gris claro alrededor de la ruleta, con el logo al frente
+3 Marcadores rojo, amarillo y azul de los 3 concursantes
+4 Panel de letras 12-14-14-12: casillas turquesa con logo, blancas al destaparse, marco celeste y franja morada para la categoría
+5 Arcos de neón cian sobre el panel y el techo
+6 Pantalla gigante con el logo de la ruleta, entre columnas
+7 Torres blancas con franjas azules y rosas
+8 Arcos de cristal azul detrás del panel
+9 Sitio del presentador junto a la consola, y azafata junto al panel
+10 Gradas azules del público (2 alturas), paredes grises
+11 Monitor pequeño colgado sobre las gradas
+12 Suelo negro azulado y techo oscuro con estructura
+13 Entrada: pasillo con marco rosa y muro azul con REGLAS
+
+Cómo encaja en el juego (repo ikeriano/ruleta-de-la-suerte-gb, v1.1):
+- El suelo y el muro morados redondos pasan a ser el plató completo: elementos 12, 10, 7 y 8
+- La ruleta (disco con aro amarillo y 24 gajos) se queda con la misma lógica de 24 gajos, pero con el dibujo del elemento 1
+- El pie gris de la ruleta pasa a ser la consola octogonal (2)
+- Los 3 atriles de colores pasan a ser 3 puestos en la consola, con sus marcadores (3)
+- El panel verde y azul pasa a turquesa (4), con los neones (5)
+- Las cámaras copian los planos K09, K10, K11 y K12 del vídeo, y los recorridos de K02, K04 y K15
+- Es nuevo: 6, 9, 11, 13 y la luz oscura con focos
+- Los personajes se mueven libres, sin copiar las poses

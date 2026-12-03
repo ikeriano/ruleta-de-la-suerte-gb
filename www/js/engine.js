@@ -24,8 +24,11 @@ export function crearEscena(fondo = 0x050814) {
     for (const f of upd) f(dt, t / 1000);
     r.render(scene, cam);
   }
-  requestAnimationFrame(loop);
-  return { r, scene, cam, onFrame: f => upd.push(f) };
+  // Modo grabación/pruebas (?rec): el tiempo lo marca la grabadora, fotograma a fotograma
+  const REC = /[?&]rec\b/.test(location.search);
+  if (REC) { let tt = 0; window.__tick = (dt = 1 / 30) => { tt += dt; for (const f of upd) f(dt, tt); r.render(scene, cam); return { calls: r.info.render.calls, tris: r.info.render.triangles }; }; window.__three = { r, scene, cam }; }
+  else requestAnimationFrame(loop);
+  return { r, scene, cam, onFrame: f => upd.push(f), REC };
 }
 const matCache = {};
 export const mat = (c, e = 0) => matCache[c + ':' + e] ||= new THREE.MeshLambertMaterial({ color: c, emissive: e ? c : 0, emissiveIntensity: e });
